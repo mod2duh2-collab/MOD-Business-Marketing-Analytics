@@ -1,0 +1,31 @@
+﻿Employee_ID,Employee_Name,Department,Job_Title,Hire_Date,Basic_Salary,Housing_Allowance,Transport_Allowance,Other_Allowances
+MOD-EMP-028,Grace Washington,IT,IT Manager,2019-12-02,5700,1200,400,550
+MOD-EMP-016,Amelia Bailey,Operations,Operations Manager,2019-09-23,5400,1150,400,500
+MOD-EMP-024,Ella Peterson,Finance,Accountant,2021-07-21,3900,850,300,300
+MOD-EMP-018,Harper Rivera,Operations,logistics Coordinator,2022-11-30,3300,750,300,240
+MOD-EMP-009,Lucas Hayes,Sales,Sales Team  Lead,2020-04-27,3900,850,350,300
+MOD-EMP-010,Mia Foster,Sales,Sales Representative,2023-08-19,2900,650,250,190
+MOD-EMP-029,Matthew Butler,IT,IT Support speclialist,2021-08-25,3700,800,300,280
+MOD-EMP-025, Sebastian Long ,Finance,Accountant,2023-06-06,3500,800,300,250
+MOD-EMP-013,Mason Bell,Marketing,Content Creator,2023-10-12,3100,700,250,220
+MOD-EMP-001,Liam Carter,Sales,Sales Representative,2023-02-14,2800,650,250,180
+MOD-EMP-005,James Parker,Sales,Sales Representative,2023-05-03,2850,650,250,190
+MOD-EMP-017,Logan Murphy,Operations,Inventory Coordinator,2021-02-17,3400,750,300,250
+MOD-EMP-006,Ava Collins,Sales,Senior Sales Representative,2020-09-16,3550,800,300,250
+MOD-EMP-014,Charlotte Ross,Marketing,Graphic Designer,2022-01-20,3300,750,250,230
+MOD-EMP-012,Isabella Price,marketing,Social Media Specialist,2022-03-08,3600,800,300,250
+MOD-EMP-023,Henry Sanders,Finance,Finance Manager,2019-04-10,5600,1200,400,550
+MOD-EMP-002,Olivia Bennett,Sales,Sales Representative,2022-07-09,2950,700,250,200
+MOD-EMP-003,Noah Mitchell,Sales,Senior Sales Representative,2021-11-22,3400,750,300,220
+MOD-EMP-026,Scarlett Hughes,Human Resources,HR Manager,2020-10-05,5000,1050,350,450
+MOD-EMP-004,Emma Brooks,Sales,Sales Representative,2024-01-18,2700,650,250,180
+MOD-EMP-022,Abigail Kelly,Customer Service,Customer Service Representative,2024-02-26,2750,650,250,180
+MOD-EMP-027,Alexander Flores,Human Resources,HR Coordinator,2022-05-19,3300,750,300,230
+MOD-EMP-019,Jack Cook,Operations,Warehouse Coordinator,2023-06-14,3000,700,300,220
+MOD-EMP-030,Chloe Simmons,Management,General Manager,2018-03-12,7500,1500,500,800
+MOD-EMP-021,Daniel Bailey,Customer service ,Customer Service Representative,2022-08-04,2850,650,250,180
+MOD-EMP-008,Sophia Ward,Sales,Sales Representative,2022-12-05,3000,700,250,200
+MOD-EMP-011,Benjamin Gray,Marketing,Marketing Manager,2020-06-15,5200,1100,350,450
+MOD-EMP-015,Ethan Cooper,Marketing,Digital Marketing Specialist,2021-09-02,3800,850,300,280
+MOD-EMP-020,Evelyn Morgan,Customer Service,Customer Service Supervisor,2020-01-13,4100,900,350,300
+MOD-EMP-007,Elijah Reed,Sales,Sales Representative,2024-03-11,2650,600,250,180
