@@ -94,3 +94,27 @@ Summary reports were prepared for the data using advanced functions (`SUMIFS`, `
 
 #### Sales
 ![Sales Report](ScreenSHots/Sales%20Report.png)
+---
+
+## 5. Dashboards
+
+The charts and dashboards were designed for data analysis and performance tracking.
+
+### Social Media Dashboard
+![Social Media Dashboard](ScreenSHots/Social%20Dashbord.png)
+
+### Campaigns Dashboard
+![Campaigns Dashboard](ScreenSHots/Screenshot%202026-12-07%20172110.png)
+
+### Power BI Dashboards
+
+#### General Dashboard
+A general dashboard to measure the overall performance of the brand:
+
+![General Dashboard](ScreenSHots/General%20Dashboard.png)
+
+#### Detailed Dashboards (Sales & Employees)
+Detailed dashboards for sales and employees:
+
+![Sales Dashboard](ScreenSHots/Sales%20Dashboard.png)
+![Employee Dashboard](ScreenSHots/Employee%20Dashboard.png)
