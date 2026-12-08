@@ -118,3 +118,13 @@ Detailed dashboards for sales and employees:
 
 ![Sales Dashboard](ScreenSHots/Sales%20Dashboard.png)
 ![Employee Dashboard](ScreenSHots/Employee%20Dashboard.png)
+
+---
+
+This project was completed during my learning journey as I continue developing my skills day by day. Thank you for viewing—here are the files for review if you would like to take a closer look:
+
+- [Social Media Excel File](Data%20Analyics/MOD_Social_Media.xlsx)
+- [Employee Excel File](Data%20Analyics/MOD_Employee.xlsx)
+- [Sales Excel File](Data%20Analyics/MOD_Sales.xlsx)
+- [Power BI Dashboard File](Data%20Analyics/MOD%20Dashboard.pbix)
+
