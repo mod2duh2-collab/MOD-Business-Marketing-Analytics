@@ -82,3 +82,15 @@ Filters and `XLOOKUP` were added in the lookup view to help search for an order,
 #### Sales
 ![Sales Felter](ScreenSHots/Sales%20Felter.png)
 ![Sales Felter 2](ScreenSHots/Sales%20Felter%202.png)
+### Reports
+
+Summary reports were prepared for the data using advanced functions (`SUMIFS`, `AVERAGEIFS`, `COUNTIFS`).
+
+#### Social Media
+![Social Report](ScreenSHots/Social%20Report.png)
+
+#### HR
+![HR Report](ScreenSHots/HR%20Report.png)
+
+#### Sales
+![Sales Report](ScreenSHots/Sales%20Report.png)
