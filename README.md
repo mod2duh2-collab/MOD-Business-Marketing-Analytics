@@ -47,3 +47,23 @@ The same cleaning steps were applied across the remaining data files:
 - Cleaning strange characters
 
 ![Power Query Cleaning](ScreenSHots/Clean.png)
+---
+
+## 4. Data Preparation for Analysis (Tables)
+
+### Social Media
+Table preparation with adding columns:
+
+![Social Table](ScreenSHots/Social%20Table.png)
+![Social Table (2)](ScreenSHots/Social%20Table%20(2).png)
+
+### HR
+Table preparation with adding columns:
+
+![HR Table](ScreenSHots/HR%20Table.png)
+
+### Sales
+Table preparation with adding columns:
+
+![Sales Table](ScreenSHots/Sales%20Table.png)
+![Sales Table 2](ScreenSHots/Sales%20Table%202.png)
