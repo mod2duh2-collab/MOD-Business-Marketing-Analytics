@@ -28,4 +28,22 @@ This portfolio covers practical digital marketing work for **MOD** using simulat
 
 - **Marketing Skills Portfolio:** [MOD_Marketing_Skills_Portfolio.pdf](MOD_Marketing_Skills_Portfolio.pdf)
 
+---
 
+## 3. Data Collection & Preparation (AI-Generated Simulation Data)
+
+The data was generated using AI for simulation and training purposes, containing minor issues that required cleaning and data preparation.
+
+- [Social Media Raw Data](Data%20Analyics/MOD_Social_Media_DATA.csv)
+- [HR Raw Data](Data%20Analyics/MOD_HR_DATA.csv)
+- [Sales Raw Data](Data%20Analyics/MOD_Sales_DATA.csv)
+
+### Data Cleaning (Power Query)
+The same cleaning steps were applied across the remaining data files:
+- Date formatting
+- Handling extra spaces
+- Formatting uppercase and lowercase letters
+- Replacing incorrect values
+- Cleaning strange characters
+
+![Power Query Cleaning](ScreenSHoTs/Clean.png)
