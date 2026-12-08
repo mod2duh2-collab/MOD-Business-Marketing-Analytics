@@ -46,4 +46,4 @@ The same cleaning steps were applied across the remaining data files:
 - Replacing incorrect values
 - Cleaning strange characters
 
-![Power Query Cleaning](ScreenSHoTs/Clean.png)
+![Power Query Cleaning](ScreenSHots/Clean.png)
