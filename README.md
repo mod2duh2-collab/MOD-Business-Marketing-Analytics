@@ -67,3 +67,18 @@ Table preparation with adding columns:
 
 ![Sales Table](ScreenSHots/Sales%20Table.png)
 ![Sales Table 2](ScreenSHots/Sales%20Table%202.png)
+### Filters & Lookup (`XLOOKUP`)
+
+Filters and `XLOOKUP` were added in the lookup view to help search for an order, an employee, or post data.
+
+#### Social Media
+![Social Filter](ScreenSHots/Social%20Filter.png)
+![Social Feilter 2](ScreenSHots/Social%20Feilter%202.png)
+
+#### HR
+![HR Felter](ScreenSHots/HR%20Felter.png)
+![HR Felter 2](ScreenSHots/HR%20Felter%202.png)
+
+#### Sales
+![Sales Felter](ScreenSHots/Sales%20Felter.png)
+![Sales Felter 2](ScreenSHots/Sales%20Felter%202.png)
